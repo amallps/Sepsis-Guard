@@ -1,0 +1,215 @@
+{
+  "status": "passed",
+  "verified_utc": "2026-10-29T06:55:59.483844+00:00",
+  "duration_seconds": 8.164364200000023,
+  "transport": "real localhost HTTP / uvicorn",
+  "model_version": "caresense-0.1.0-676972cccc",
+  "request_count": 34,
+  "requests": [
+    {
+      "method": "GET",
+      "path": "/health",
+      "status_code": 200
+    },
+    {
+      "method": "GET",
+      "path": "/openapi.json",
+      "status_code": 200
+    },
+    {
+      "method": "GET",
+      "path": "/patients",
+      "status_code": 200
+    },
+    {
+      "method": "GET",
+      "path": "/vitals",
+      "status_code": 200
+    },
+    {
+      "method": "GET",
+      "path": "/vitals",
+      "status_code": 200
+    },
+    {
+      "method": "POST",
+      "path": "/patients/demo-1/predict",
+      "status_code": 200
+    },
+    {
+      "method": "GET",
+      "path": "/vitals",
+      "status_code": 200
+    },
+    {
+      "method": "POST",
+      "path": "/patients/demo-2/predict",
+      "status_code": 200
+    },
+    {
+      "method": "GET",
+      "path": "/vitals",
+      "status_code": 200
+    },
+    {
+      "method": "POST",
+      "path": "/patients/demo-3/predict",
+      "status_code": 200
+    },
+    {
+      "method": "GET",
+      "path": "/vitals",
+      "status_code": 200
+    },
+    {
+      "method": "POST",
+      "path": "/patients/demo-4/predict",
+      "status_code": 200
+    },
+    {
+      "method": "GET",
+      "path": "/vitals",
+      "status_code": 200
+    },
+    {
+      "method": "POST",
+      "path": "/patients/demo-5/predict",
+      "status_code": 200
+    },
+    {
+      "method": "GET",
+      "path": "/vitals",
+      "status_code": 200
+    },
+    {
+      "method": "GET",
+      "path": "/patients/demo-1/features",
+      "status_code": 200
+    },
+    {
+      "method": "GET",
+      "path": "/patients/demo-1/explain",
+      "status_code": 200
+    },
+    {
+      "method": "GET",
+      "path": "/patients/demo-1/trajectory",
+      "status_code": 200
+    },
+    {
+      "method": "GET",
+      "path": "/alert-status/demo-1",
+      "status_code": 200
+    },
+    {
+      "method": "DELETE",
+      "path": "/patients/demo-1",
+      "status_code": 403
+    },
+    {
+      "method": "POST",
+      "path": "/vitals",
+      "status_code": 422
+    },
+    {
+      "method": "GET",
+      "path": "/vitals",
+      "status_code": 200
+    },
+    {
+      "method": "POST",
+      "path": "/vitals",
+      "status_code": 200
+    },
+    {
+      "method": "POST",
+      "path": "/patients/demo-1/predict",
+      "status_code": 200
+    },
+    {
+      "method": "POST",
+      "path": "/vitals",
+      "status_code": 200
+    },
+    {
+      "method": "POST",
+      "path": "/patients",
+      "status_code": 201
+    },
+    {
+      "method": "POST",
+      "path": "/patients/user-333eb10985014f12804e5bb6146b9021/predict",
+      "status_code": 200
+    },
+    {
+      "method": "DELETE",
+      "path": "/patients/user-333eb10985014f12804e5bb6146b9021",
+      "status_code": 200
+    },
+    {
+      "method": "POST",
+      "path": "/patients/user-333eb10985014f12804e5bb6146b9021/predict",
+      "status_code": 404
+    },
+    {
+      "method": "POST",
+      "path": "/patients",
+      "status_code": 201
+    },
+    {
+      "method": "POST",
+      "path": "/patients/user-7df01ae3a96849e09337bbdad2919a4b/predict",
+      "status_code": 422
+    },
+    {
+      "method": "POST",
+      "path": "/reset",
+      "status_code": 200
+    },
+    {
+      "method": "GET",
+      "path": "/vitals",
+      "status_code": 200
+    },
+    {
+      "method": "GET",
+      "path": "/patients",
+      "status_code": 200
+    }
+  ],
+  "five_actual_demo_predictions": [
+    {
+      "patient_id": "demo-1",
+      "risk_probability": 0.008156095589800781,
+      "risk_tier": "Lower"
+    },
+    {
+      "patient_id": "demo-2",
+      "risk_probability": 0.07164020433132534,
+      "risk_tier": "Lower"
+    },
+    {
+      "patient_id": "demo-3",
+      "risk_probability": 0.05874155790917126,
+      "risk_tier": "Lower"
+    },
+    {
+      "patient_id": "demo-4",
+      "risk_probability": 0.012175784008549418,
+      "risk_tier": "Lower"
+    },
+    {
+      "patient_id": "demo-5",
+      "risk_probability": 0.022437629628635512,
+      "risk_tier": "Lower"
+    }
+  ],
+  "direct_saved_model_probability_and_shap_parity": true,
+  "history_edit_recomputes_prediction": true,
+  "invalid_update_preserves_state": true,
+  "protected_presets_and_user_crud": true,
+  "reset_restores_exact_histories": true,
+  "empty_clinical_history_withheld": true,
+  "hardware_tested": false,
+  "critical_branch_note": "If absent from real demo outputs, Critical handling is tested separately using an explicitly injected test double; no official model risk is overridden."
+}
